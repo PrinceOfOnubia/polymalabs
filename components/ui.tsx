@@ -29,7 +29,7 @@ export function CTASection() {
     <section className="footer-cta grid-panel">
       <div className="orbital-grid" aria-hidden="true" />
       <div><h2>Have an idea? Let&apos;s build it.</h2><p>Turn the concept into a working product.</p></div>
-      <Link href="/contact" className="btn btn-secondary">Start A Project -&gt;</Link>
+      <a href="/contact" className="btn btn-secondary footer-cta-action">Start A Project -&gt;</a>
     </section>
   );
 }

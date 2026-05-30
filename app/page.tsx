@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { CTASection, TextLink } from "@/components/ui";
-import { FloatingContactActions } from "@/components/contact-actions";
 
 const services = [
   ["01", "Web Applications", "Modern frontend and backend systems designed for product growth."],
@@ -15,7 +14,7 @@ export default function Home() {
       <section className="hero-grid" aria-labelledby="hero-title">
         <div>
           <p className="eyebrow">{"// Software Systems Studio"}</p>
-          <h1 id="hero-title" className="hero-title">Software for the next wave of the internet.</h1>
+          <h1 id="hero-title" className="hero-title">Software for what&apos;s next.</h1>
           <p className="subheadline">PolymaLabs designs, builds, and launches modern digital products across Web2, Web3, AI, and emerging technologies.</p>
           <ul className="signal-list"><li>Design useful products</li><li>Build scalable systems</li><li>Launch with precision</li></ul>
           <div className="hero-actions">
@@ -34,7 +33,7 @@ export default function Home() {
             <p><span className="green">&gt;</span> READY TO BUILD?</p>
             <i className="cursor" />
           </div>
-          <Link href="/contact" className="terminal-btn terminal-entry">[ Open Project Channel ] _</Link>
+          <Link href="/contact" className="terminal-btn terminal-entry">[ Get In Touch ] _</Link>
         </article>
       </section>
 
@@ -46,7 +45,7 @@ export default function Home() {
             ["[@]", "Architecture", "SCALABLE", "Clean foundations for the next stage."],
             ["[#]", "Technology Range", "WEB2 + WEB3", "Practical fluency across the stack."],
             ["[*]", "Product Approach", "FOUNDER FIRST", "Clear process. Direct collaboration."],
-          ].map(([icon,label,value,copy]) => <article className="metric" key={label}><span className="metric-icon">{icon}</span><p>{label}</p><strong>{value}</strong><span>{copy}</span></article>)}
+          ].map(([icon,label,value,copy]) => <article className="metric" key={label}><span className="metric-icon">{icon}</span><p>{label}</p><strong className={value === "FOUNDER FIRST" ? "metric-value-compact" : undefined}>{value}</strong><span>{copy}</span></article>)}
         </div>
       </section>
 
@@ -70,7 +69,6 @@ export default function Home() {
         {services.map(([num,title,copy]) => <article key={num} className="service-card grid-panel"><span className="card-num">[{num}]</span><h2>{title}</h2><p>{copy}</p><TextLink href="/services">View Capability</TextLink></article>)}
       </section>
       <CTASection />
-      <FloatingContactActions />
     </>
   );
 }

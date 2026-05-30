@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { FloatingContactActions } from "@/components/contact-actions";
 
 export const metadata: Metadata = {
   title: {
@@ -30,6 +31,7 @@ export default function RootLayout({
         <div className="site-shell">
           <Header />
           <main>{children}</main>
+          <FloatingContactActions />
           <Footer />
         </div>
       </body>

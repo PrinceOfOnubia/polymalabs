@@ -11,7 +11,7 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-brand">
-        <span>POLYMA</span><span>LABS</span>
+        <span>POLYMALABS</span>
         <small>(c) {new Date().getFullYear()} PolymaLabs</small>
       </div>
       <nav aria-label="Footer links">
